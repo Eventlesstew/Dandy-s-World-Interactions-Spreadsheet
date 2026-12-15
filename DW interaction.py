@@ -50,7 +50,7 @@ def get_interactions(toons):
             ) in (
                 tables
             ):  # This ensures that dialogue from Dandy and Dyle are not missed
-                table = t.find("tbody")
+                table = t.find("tbody")     
                 rows = table.find_all("tr")
 
                 interaction = [copy.copy(c), "", ""]
